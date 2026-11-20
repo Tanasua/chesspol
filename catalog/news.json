@@ -560,6 +560,40 @@
       "news": true,
       "lichess_tour": "wLrwkC0C",
       "pgn_verified": false
+    },
+    {
+      "id": "news_total_chess_world_championship_tour_pilo_arjun_martirosyan_523",
+      "white": "Arjun Erigaisi",
+      "black": "Haik Martirosyan",
+      "year": 2026,
+      "result": "1-0",
+      "white_last": "Erigaisi",
+      "black_last": "Martirosyan",
+      "white_first": "Arjun",
+      "black_first": "Haik",
+      "site": "Budapest, HU",
+      "event": "Total Chess World Championship Tour Pilot 2026",
+      "label": "Total Chess World Championship Tour Pilot · Finals | Game 1 | Blitz",
+      "news": true,
+      "lichess_tour": "6PTzCQFL",
+      "pgn_verified": false
+    },
+    {
+      "id": "news_total_chess_world_championship_tour_pilo_martirosyan_arjun_535",
+      "white": "Haik Martirosyan",
+      "black": "Arjun Erigaisi",
+      "year": 2026,
+      "result": "0-1",
+      "white_last": "Martirosyan",
+      "black_last": "Erigaisi",
+      "white_first": "Haik",
+      "black_first": "Arjun",
+      "site": "Budapest, HU",
+      "event": "Total Chess World Championship Tour Pilot 2026",
+      "label": "Total Chess World Championship Tour Pilot · Finals | Game 2 | Blitz",
+      "news": true,
+      "lichess_tour": "6PTzCQFL",
+      "pgn_verified": false
     }
   ]
 }
