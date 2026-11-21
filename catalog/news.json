@@ -594,6 +594,23 @@
       "news": true,
       "lichess_tour": "6PTzCQFL",
       "pgn_verified": false
+    },
+    {
+      "id": "news_total_chess_world_championship_tour_pilo_duda_niemann_604",
+      "white": "Jan-Krzysztof Duda",
+      "black": "Hans Niemann",
+      "year": 2026,
+      "result": "1-0",
+      "white_last": "Duda",
+      "black_last": "Niemann",
+      "white_first": "Jan-Krzysztof",
+      "black_first": "Hans",
+      "site": "Budapest, HU",
+      "event": "Total Chess World Championship Tour Pilot 2026",
+      "label": "Total Chess World Championship Tour Pilot · Finals | Game 8 | Blitz",
+      "news": true,
+      "lichess_tour": "6PTzCQFL",
+      "pgn_verified": false
     }
   ]
 }
