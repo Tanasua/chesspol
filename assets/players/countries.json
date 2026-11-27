@@ -720,6 +720,17 @@
     ],
     "qid": "Q60779"
   },
+  "Daniel Howard Fernandez": {
+    "periods": [
+      {
+        "code": "sg",
+        "from": null,
+        "prop": "P1532",
+        "to": 2015
+      }
+    ],
+    "qid": "Q27524992"
+  },
   "David Anton Guijarro": {
     "periods": [
       {
@@ -921,6 +932,17 @@
     ],
     "qid": "Q1363654"
   },
+  "Eytan Rozen": {
+    "periods": [
+      {
+        "code": "il",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q71319685"
+  },
   "Fabiano Caruana": {
     "periods": [
       {
@@ -1056,6 +1078,17 @@
     ],
     "qid": "Q315155"
   },
+  "Gawain Jones": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q541729"
+  },
   "Georg Rotlewi": {
     "periods": [
       {
@@ -1094,6 +1127,17 @@
       }
     ],
     "qid": "Q15302250"
+  },
+  "Gukesh D": {
+    "periods": [
+      {
+        "code": "in",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q56026072"
   },
   "Gukesh Dommaraju": {
     "periods": [
@@ -1160,6 +1204,28 @@
       }
     ],
     "qid": "Q134314506"
+  },
+  "Harika Dronavalli": {
+    "periods": [
+      {
+        "code": "in",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q109147059"
+  },
+  "Harry Grieve": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q71317999"
   },
   "Harry Nelson Pillsbury": {
     "periods": [
@@ -2076,6 +2142,17 @@
     ],
     "qid": "Q313778"
   },
+  "Nihal Sarin": {
+    "periods": [
+      {
+        "code": "in",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q17386461"
+  },
   "Nikita Meshkovs": {
     "periods": [
       {
@@ -2365,6 +2442,17 @@
     ],
     "qid": "Q203477"
   },
+  "Rasmus Svane": {
+    "periods": [
+      {
+        "code": "de",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q20179966"
+  },
   "Ray Robson": {
     "periods": [
       {
@@ -2427,6 +2515,17 @@
     ],
     "qid": "Q945565"
   },
+  "Rinat Jumabayev": {
+    "periods": [
+      {
+        "code": "kz",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q4181620"
+  },
   "Robert Eugene Byrne": {
     "periods": [
       {
@@ -2459,6 +2558,17 @@
       }
     ],
     "qid": "Q41314"
+  },
+  "Roman Dehtiarov": {
+    "periods": [
+      {
+        "code": "ua",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q118149716"
   },
   "Rosa Adela Lorente Serrano": {
     "periods": [
@@ -2640,6 +2750,17 @@
     ],
     "qid": "Q217198"
   },
+  "Shreyas Royal": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q108394449"
+  },
   "Siegbert Tarrasch": {
     "periods": [
       {
@@ -2683,6 +2804,17 @@
       }
     ],
     "qid": "Q166086"
+  },
+  "Supratit Banerjee": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q124061113"
   },
   "Szymon Winawer": {
     "periods": [
@@ -2846,6 +2978,23 @@
     "qid": "Q104148"
   },
   "Vassily Ivanchuk": {
+    "periods": [
+      {
+        "code": "ua",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      },
+      {
+        "code": "su",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q208229"
+  },
+  "Vasyl Ivanchuk": {
     "periods": [
       {
         "code": "ua",
