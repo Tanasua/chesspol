@@ -300,6 +300,17 @@
     ],
     "qid": "Q276885"
   },
+  "Andrew Philip Smith": {
+    "periods": [
+      {
+        "code": "ie",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q71301186"
+  },
   "Andy Woodward": {
     "periods": [
       {
@@ -519,6 +530,17 @@
     ],
     "qid": "Q47543934"
   },
+  "Balázs Pásztor": {
+    "periods": [
+      {
+        "code": "hu",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q108379634"
+  },
   "Bartosz Soćko": {
     "periods": [
       {
@@ -551,6 +573,17 @@
       }
     ],
     "qid": "Q22570141"
+  },
+  "Benny Aizenberg": {
+    "periods": [
+      {
+        "code": "il",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q108300832"
   },
   "Bent Larsen": {
     "periods": [
@@ -585,6 +618,23 @@
       }
     ],
     "qid": "Q28479507"
+  },
+  "Bobby Cheng": {
+    "periods": [
+      {
+        "code": "nz",
+        "from": null,
+        "prop": "P1532",
+        "to": 2009
+      },
+      {
+        "code": "au",
+        "from": 2009,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q4934852"
   },
   "Boris Gelfand": {
     "periods": [
@@ -631,6 +681,28 @@
       }
     ],
     "qid": "Q177310"
+  },
+  "Brandon Jacobson": {
+    "periods": [
+      {
+        "code": "us",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q59139044"
+  },
+  "Bánk Szalay-Őcsák": {
+    "periods": [
+      {
+        "code": "hu",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q123283687"
   },
   "Carissa Yip": {
     "periods": [
@@ -887,6 +959,17 @@
       }
     ],
     "qid": "Q352495"
+  },
+  "Elliot Papadiamandis": {
+    "periods": [
+      {
+        "code": "fr",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q108379240"
   },
   "Emanuel Lasker": {
     "periods": [
@@ -1282,6 +1365,17 @@
     ],
     "qid": "Q108396478"
   },
+  "Ilay Zakin": {
+    "periods": [
+      {
+        "code": "il",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q127068907"
+  },
   "Ilze Bērziņa": {
     "periods": [
       {
@@ -1336,6 +1430,17 @@
       }
     ],
     "qid": "Q108398919"
+  },
+  "Jan Murawski": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q126279037"
   },
   "Jan Timman": {
     "periods": [
@@ -1509,6 +1614,28 @@
     ],
     "qid": "Q450419"
   },
+  "John R Richardson": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q71306016"
+  },
+  "Jonah B Willow": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q71318714"
+  },
   "Jorden van Foreest": {
     "periods": [
       {
@@ -1567,6 +1694,10 @@
       }
     ],
     "qid": "Q109923400"
+  },
+  "Kai Hanache": {
+    "periods": [],
+    "qid": "Q140984004"
   },
   "Karthik Venkataraman": {
     "periods": [
@@ -1853,6 +1984,17 @@
     ],
     "qid": "Q734168"
   },
+  "Maciej Czopor": {
+    "periods": [
+      {
+        "code": "pl",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q108427724"
+  },
   "Mads Andersen": {
     "periods": [
       {
@@ -1886,6 +2028,17 @@
     ],
     "qid": "Q113673432"
   },
+  "Maksym Pankiv": {
+    "periods": [
+      {
+        "code": "ua",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q140199200"
+  },
   "Marc Andria Maurizzi": {
     "periods": [
       {
@@ -1896,6 +2049,28 @@
       }
     ],
     "qid": "Q47543951"
+  },
+  "Marcus R Harvey": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q71316445"
+  },
+  "Mark Hebden": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q2155549"
   },
   "Martin Krämer": {
     "periods": [
@@ -1984,6 +2159,17 @@
       }
     ],
     "qid": "Q108643151"
+  },
+  "Mei-Xian Eunice Hng": {
+    "periods": [
+      {
+        "code": "sg",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q120175520"
   },
   "Michael Adams": {
     "periods": [
@@ -2131,6 +2317,17 @@
     ],
     "qid": "Q517307"
   },
+  "Neil McDonald": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q950858"
+  },
   "Nigel Short": {
     "periods": [
       {
@@ -2197,6 +2394,17 @@
     ],
     "qid": "Q27534239"
   },
+  "Noga Orian": {
+    "periods": [
+      {
+        "code": "il",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q118153975"
+  },
   "Oleg Chernikov": {
     "periods": [
       {
@@ -2213,6 +2421,17 @@
       }
     ],
     "qid": "Q4513619"
+  },
+  "Oleksii Karvatskyi": {
+    "periods": [
+      {
+        "code": "ua",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q135440604"
   },
   "Ossip Bernstein": {
     "periods": [
@@ -2326,6 +2545,17 @@
     ],
     "qid": "Q555232"
   },
+  "Peter J Sowray": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q27532476"
+  },
   "Peter Leko": {
     "periods": [
       {
@@ -2408,6 +2638,10 @@
       }
     ],
     "qid": "Q382615"
+  },
+  "Qixiang Han": {
+    "periods": [],
+    "qid": "Q140916089"
   },
   "Radosław Wojtaszek": {
     "periods": [
@@ -2927,6 +3161,17 @@
     ],
     "qid": "Q108469488"
   },
+  "Tobias Kuegel": {
+    "periods": [
+      {
+        "code": "de",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q109382431"
+  },
   "Toms Kantans": {
     "periods": [
       {
@@ -3282,6 +3527,17 @@
       }
     ],
     "qid": "Q434808"
+  },
+  "Zi Han Goh": {
+    "periods": [
+      {
+        "code": "sg",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q109418396"
   },
   "Étienne Bacrot": {
     "periods": [
