@@ -2317,6 +2317,17 @@
     ],
     "qid": "Q517307"
   },
+  "Neil Berry": {
+    "periods": [
+      {
+        "code": "gb",
+        "from": null,
+        "prop": "P27",
+        "to": null
+      }
+    ],
+    "qid": "Q71311478"
+  },
   "Neil McDonald": {
     "periods": [
       {
@@ -2544,6 +2555,17 @@
       }
     ],
     "qid": "Q555232"
+  },
+  "Peter Carroll": {
+    "periods": [
+      {
+        "code": "ie",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q108611226"
   },
   "Peter J Sowray": {
     "periods": [
