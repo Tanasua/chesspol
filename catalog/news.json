@@ -900,6 +900,40 @@
       "news": true,
       "lichess_tour": "6PTzCQFL",
       "pgn_verified": false
+    },
+    {
+      "id": "news_fide_world_chess_championship_2026_sindarov_d_12",
+      "white": "Javokhir Sindarov",
+      "black": "Gukesh Dommaraju",
+      "year": 2026,
+      "result": "1/2-1/2",
+      "white_last": "Sindarov",
+      "black_last": "Dommaraju",
+      "white_first": "Javokhir",
+      "black_first": "Gukesh",
+      "site": "Geneva, Switzerland",
+      "event": "FIDE World Chess Championship 2026",
+      "label": "FIDE World Chess Championship · Game 13",
+      "news": true,
+      "lichess_tour": "qfkdt8mn",
+      "pgn_verified": false
+    },
+    {
+      "id": "news_london_chess_classic_2026_cieslik_bartel_995",
+      "white": "Bartosz Cieslik",
+      "black": "Mateusz Bartel",
+      "year": 2026,
+      "result": "0-1",
+      "white_last": "Cieslik",
+      "black_last": "Bartel",
+      "white_first": "Bartosz",
+      "black_first": "Mateusz",
+      "site": "https://lichess.org/broadcast/london-chess-classic-2026-super-rapidplay/round-1/jyECSZH8/fb2RUrqz",
+      "event": "London Chess Classic 2026",
+      "label": "London Chess Classic · London Chess Classic 2026: Super Rapidplay | Round 1",
+      "news": true,
+      "lichess_tour": "1V1OT8Fs",
+      "pgn_verified": false
     }
   ]
 }

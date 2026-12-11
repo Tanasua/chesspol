@@ -870,6 +870,10 @@
     ],
     "qid": "Q698406"
   },
+  "Dildarav Lishoy Gengis Paratazham": {
+    "periods": [],
+    "qid": "Q142397609"
+  },
   "Ding Liren": {
     "periods": [
       {
@@ -2038,6 +2042,17 @@
       }
     ],
     "qid": "Q140199200"
+  },
+  "Mandar Pradip Lad": {
+    "periods": [
+      {
+        "code": "in",
+        "from": null,
+        "prop": "P1532",
+        "to": null
+      }
+    ],
+    "qid": "Q140910056"
   },
   "Marc Andria Maurizzi": {
     "periods": [
