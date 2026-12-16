@@ -11,6 +11,7 @@ Klatki idą jako surowe RGB do ffmpeg przez stdin — bez plików pośrednich.
 from __future__ import annotations
 
 import io
+import os
 import subprocess
 from dataclasses import dataclass
 from pathlib import Path
@@ -43,7 +44,7 @@ PHOTO_W, PHOTO_H = 220, 275
 # w złotej ramie z poświatą, karty z cienką złotą obwódką, nagłówki szeryfowe (Playfair Display, SIL OFL).
 # plansza wg motywu dnia (src/themes.py, BOARD_THEME ustawia scheduler/news przed renderem); domyślnie brązowa Lichess
 LIGHT, DARK = _themes.current()["light"], _themes.current()["dark"]
-HL = (246, 214, 90, 110)
+HL = _themes.current().get("hl", (246, 214, 90, 110))  # podświetlenie ruchu; motyw może mieć własne (żółta plansza)
 CHECK = (200, 40, 36, 150)
 BG, FG, DIM, ACCENT = (12, 11, 10), (240, 232, 214), (150, 140, 122), (214, 176, 96)
 GOLD_DIM = (140, 112, 60)
@@ -93,7 +94,13 @@ def _font(size: int, bold: bool = False, weight: str | None = None) -> ImageFont
 
 def _serif(size: int, weight: str = "semibold") -> ImageFont.FreeTypeFont:
     """Nagłówki (rok, bieżący ruch, nazwisko): Playfair Display; kanał hindi — krój kanału (brak szeryfowego dewanagari)."""
-    path = FONTS / "playfair" / f"PlayfairDisplay-{WEIGHTS.get(weight, 'SemiBold')}.ttf"
+    head = os.environ.get("HEAD_FONT", "playfair").strip().lower()  # krój tygodnia (themes.HEAD_FONTS, 16.12.2026)
+    w = WEIGHTS.get(weight, "SemiBold")
+    if L.code != "hi" and head in ("raleway", "montserrat"):
+        p2 = _font_path("Raleway" if head == "raleway" else "Montserrat", w)
+        if p2:
+            return ImageFont.truetype(str(p2), size)
+    path = FONTS / "playfair" / f"PlayfairDisplay-{w}.ttf"
     if L.code == "hi" or not path.exists():
         return _font(size, True)
     return ImageFont.truetype(str(path), size)
@@ -151,7 +158,13 @@ def _sprites() -> dict:
     for color in (chess.WHITE, chess.BLACK):
         for pt in range(1, 7):
             p = chess.Piece(pt, color)
-            png = cairosvg.svg2png(bytestring=chess.svg.piece(p, size=SQ).encode(),
+            svg = chess.svg.piece(p, size=SQ)
+            white_fill, black_fill = _themes.piece_colors()  # komplet figur tygodnia (themes.PIECE_STYLES)
+            if color == chess.WHITE and white_fill != "#ffffff":
+                svg = svg.replace("fill:#ffffff", f"fill:{white_fill}").replace('fill="#fff"', f'fill="{white_fill}"')
+            elif color == chess.BLACK and black_fill != "#000000":
+                svg = svg.replace("fill:#000000", f"fill:{black_fill}").replace('fill="#000"', f'fill="{black_fill}"')
+            png = cairosvg.svg2png(bytestring=svg.encode(),
                                    output_width=SQ, output_height=SQ)
             out[(pt, color)] = Image.open(io.BytesIO(png)).convert("RGBA")
     return out
