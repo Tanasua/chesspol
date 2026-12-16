@@ -54,7 +54,7 @@ jobs:
           CHANNELS: ${{ inputs.channels }}
           AFTER: ${{ inputs.after }}
           DRY: ${{ inputs.dry }}
-          INTERVAL_DAYS: "1"
+          INTERVAL_DAYS: "7"
         run: |
           rc=0
           for ch in $CHANNELS; do

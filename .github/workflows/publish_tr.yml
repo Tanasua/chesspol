@@ -75,7 +75,7 @@ jobs:
         env:
           CHANNEL: tr
           PUBLISH_TZ: Europe/Istanbul
-          INTERVAL_DAYS: "1"
+          INTERVAL_DAYS: "7"
         run: python src/scheduler.py --plan
 
       - name: Produce and schedule
@@ -98,8 +98,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PUBLISH_TZ: Europe/Istanbul
           PUBLISH_HOUR: "18"
-          INTERVAL_DAYS: "1"           # 1 odcinek dziennie (+ ewentualnie nowość z turnieju)
-          BUFFER: ${{ inputs.ahead || '7' }}         # tydzień naprzód
+          INTERVAL_DAYS: "7"           # 1 odcinek na tydzień na kanał (decyzja właściciela 16.12.2026)
+          BUFFER: ${{ inputs.ahead || '2' }}         # 2 tygodnie naprzód (1 odcinek/tydz.)
           MAX_PER_RUN: ${{ inputs.ahead || '1' }}
           FIRST_DAY: ${{ inputs.first_day }}
           GAME: ${{ inputs.game }}
