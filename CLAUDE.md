@@ -219,3 +219,7 @@ Pliki:
 - Historia ElevenLabs: po każdym nagraniu wpis jest usuwany (tts_elevenlabs._delete_history; KEEP_TTS_HISTORY=1 wyłącza).
 - Kanał niemiecki wstrzymany (stary kanał DE to teraz newsowy DREI MINUTEN): publish_de.yml wyłączony, news_watch bez de.
   Szachy NIGDY nie idą na DREI MINUTEN; ewentualny nowy kanał DE — osobny token.
+- Projekt makiety co tydzień (16.12.2026, themes.design_for/apply): plansza 5 wariantów (brown/green/yellow/blue/purple,
+  cykl 5 tyg.), figury 3 komplety (classic / ivory — kość słoniowa+heban / slate — chłodna biel+grafit, cykl 3 tyg.),
+  krój nagłówków 3 (Playfair / Raleway / Montserrat, co 4 tyg.; kanał hi — zawsze Hind). Zmienne: BOARD_THEME, PIECE_STYLE,
+  HEAD_FONT (ustawia scheduler/news przed renderem). Żółta plansza ma niebieskie podświetlenie ruchu (theme "hl").

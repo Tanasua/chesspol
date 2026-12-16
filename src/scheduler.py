@@ -334,8 +334,8 @@ def produce(game: dict, publish_at: datetime, no_upload: bool, dry_tts: bool = F
     py = sys.executable
 
     import themes
-    os.environ["BOARD_THEME"] = themes.for_day(publish_at.astimezone(TZ))  # plansza i gama okładki wg dnia publikacji
-    print(f"Motyw dnia: {os.environ['BOARD_THEME']}")
+    _d = themes.apply(publish_at.astimezone(TZ))  # plansza, figury i krój nagłówków wg tygodnia (themes.design_for)
+    print(f"Projekt tygodnia: plansza {_d['board']}, figury {_d['pieces']}, krój {_d['font']}")
     if not script_path.exists():
         run([py, str(SRC / "script_gen.py"), "--pgn", str(pgn), "--out", str(script_path), "--name", gid])
     run([py, str(SRC / "main.py"), "--pgn", str(pgn), "--script", str(script_path), "--out", str(video)]

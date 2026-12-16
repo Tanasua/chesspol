@@ -549,8 +549,8 @@ def main() -> int:
     slot = (S.next_slot(state["episodes"], datetime.now(timezone.utc), None, ("news",) if args.news_day else None)[0]
             if to_yt else None)
     import themes
-    os.environ["BOARD_THEME"] = themes.for_day((slot or datetime.now(timezone.utc)).astimezone(S.TZ))
-    print(f"Motyw dnia: {os.environ['BOARD_THEME']}")
+    _d = themes.apply((slot or datetime.now(timezone.utc)).astimezone(S.TZ))  # plansza, figury i krój nagłówków wg tygodnia (themes.design_for)
+    print(f"Projekt tygodnia: plansza {_d['board']}, figury {_d['pieces']}, krój {_d['font']}")
 
     py = sys.executable
     script = L.scripts / f"{gid}.json"
