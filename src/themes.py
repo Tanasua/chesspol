@@ -26,6 +26,10 @@ DEFAULT = "brown"
 
 def for_day(dt: datetime) -> str:
     """Motyw na dzień publikacji (dt w strefie kanału); dni poza grafikiem — brązowy."""
+    import os
+    if os.environ.get("RUBRIC_BY_WEEK", "1") != "0":  # rubryki co tydzień (16.12.2026): kolor wg rubryki tygodnia
+        rot = ("brown", "green", "blue", "purple")  # history / national / news / top (scheduler.WEEK_ROTATION)
+        return rot[(dt.date().toordinal() // 7) % len(rot)]
     return DAY_THEME.get(dt.weekday(), DEFAULT)
 
 
