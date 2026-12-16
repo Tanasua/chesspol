@@ -209,3 +209,13 @@ Pliki:
 3. PGN dla partii bez 2 źródeł (lista w catalog/LISTA.md); rozstrzygnąć konflikt #61.
 4. facts/<nazwa>.md dla każdej partii (zweryfikowane fakty historyczne).
 5. "Polska nieśmiertelna" (Glücksberg–Najdorf) — w katalogu jako disputed, scheduler ją pomija.
+
+## Decyzje właściciela 16.12.2026
+- Raz w tygodniu na kanał: sobota (PUBLISH_DAYS=5), losowa pora w oknie wieczornym (_evening), INTERVAL_DAYS=7, BUFFER=2.
+- Rubryki rotują co tydzień, nie co dzień: historia → gwiazda kraju → świeży turniej (news_watch) → top (scheduler.WEEK_ROTATION,
+  ciągły licznik tygodni; RUBRIC_BY_WEEK=0 przywraca stary układ wg dni). Kolor motywu wg rubryki tygodnia (themes.for_day).
+- Lektorzy: src/voices.py — głos z sekretu + 3 głosy z biblioteki ElevenLabs na język, stały dla odcinka (hash id partii);
+  głos z biblioteki dodawany do konta automatycznie, w razie błędu — głos z sekretu. VOICE_ROTATION=0 wyłącza.
+- Historia ElevenLabs: po każdym nagraniu wpis jest usuwany (tts_elevenlabs._delete_history; KEEP_TTS_HISTORY=1 wyłącza).
+- Kanał niemiecki wstrzymany (stary kanał DE to teraz newsowy DREI MINUTEN): publish_de.yml wyłączony, news_watch bez de.
+  Szachy NIGDY nie idą na DREI MINUTEN; ewentualny nowy kanał DE — osobny token.

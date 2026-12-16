@@ -144,6 +144,9 @@ def main() -> int:
         return 0
 
     voice_id = os.environ.get(L.voice_env, "")
+    if L.tts == "elevenlabs" and not args.dry_run:  # rotacja lektorów (src/voices.py, decyzja właściciela 16.12.2026)
+        from voices import choose
+        voice_id = choose(L.code, Path(args.pgn).stem, voice_id)
     if not args.dry_run and not voice_id:
         print(f"Brak {L.voice_env}", file=sys.stderr)
         return 2

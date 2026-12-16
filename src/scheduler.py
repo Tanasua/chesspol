@@ -45,7 +45,8 @@ BUFFER = int(os.environ.get("BUFFER", "2"))            # ile odcinków trzymać 
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "1"))
 MODERN_YEAR = int(os.environ.get("GAP_MODERN_YEAR", "2010"))  # "współczesna" partia do wypełnienia dziury
 # dni publikacji (0 = pon): wt, czw, sob, nd — "praktycznie co drugi dzień" (decyzja właściciela 19.10.2026)
-PUBLISH_DAYS = {int(x) for x in os.environ.get("PUBLISH_DAYS", "1,3,5,6").split(",") if x.strip()}
+# z 16.12.2026: raz w tygodniu, w sobotę (różna pora — _evening), rubryki rotują co tydzień (rubric_of)
+PUBLISH_DAYS = {int(x) for x in os.environ.get("PUBLISH_DAYS", "5").split(",") if x.strip()}
 PUBLISH_WINDOW = os.environ.get("PUBLISH_WINDOW", "18:00-21:30")  # okno wieczorne, czas lokalny kanału
 PUBLISH_RANDOM = os.environ.get("PUBLISH_RANDOM", "1") != "0"
 MIN_LEAD = timedelta(hours=int(os.environ.get("MIN_LEAD_HOURS", "6")))  # zapas na przetworzenie przez YouTube
@@ -105,7 +106,15 @@ TOP_RE = re.compile(r"Carlsen|Nakamura|Caruana|Gukesh|Praggnanandhaa|Firouzja|Er
                     r"Abdusattorov|Wesley So|\bSo, W|Giri|Keymer|Anand|Kramnik|Aronian|Karjakin|Duda", re.I)
 
 
+# RUBRYKI WG TYGODNIA (decyzja właściciela 16.12.2026): jeden odcinek na tydzień, co tydzień inna rubryka —
+# historia, gwiazda kraju, świeży turniej, topowy szachista. RUBRIC_BY_WEEK=0 przywraca rubryki wg dnia.
+WEEK_ROTATION = ("history", "national", "news", "top")
+RUBRIC_BY_WEEK = os.environ.get("RUBRIC_BY_WEEK", "1") != "0"
+
+
 def rubric_of(day: date) -> str:
+    if RUBRIC_BY_WEEK:
+        return WEEK_ROTATION[(day.toordinal() // 7) % len(WEEK_ROTATION)]  # ciągły licznik tygodni (bez skoku 53->1)
     return RUBRIC_DAYS.get(day.weekday(), "history")
 
 

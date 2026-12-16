@@ -75,6 +75,20 @@ def words_from_alignment(alignment: dict) -> tuple[list, list, list]:
 FALLBACK_MODEL = "eleven_multilingual_v2"
 
 
+def _delete_history(r, headers) -> None:
+    """Usuwa wygenerowane nagranie z historii ElevenLabs (decyzja właściciela 16.12.2026: nie zostawiamy tekstów
+    w kabinecie). Plik jest już w odpowiedzi i w cache. Błąd nie przerywa odcinka. KEEP_TTS_HISTORY=1 wyłącza."""
+    if os.environ.get("KEEP_TTS_HISTORY") == "1":
+        return
+    hid = r.headers.get("history-item-id") or r.headers.get("request-id")
+    if not hid:
+        return
+    try:
+        requests.delete(f"https://api.elevenlabs.io/v1/history/{hid}", headers=headers, timeout=30)
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::Historia ElevenLabs: {e.__class__.__name__}")
+
+
 def synthesize(text: str, cache_dir: Path, voice_id: str, model: str = DEFAULT_MODEL,
                retries: int = 3) -> TTSResult:
     """Jak _synthesize; gdy tańszy model odrzuci żądanie albo nie zwróci alignment — ten sam tekst na FALLBACK_MODEL."""
@@ -111,6 +125,7 @@ def _synthesize(text: str, cache_dir: Path, voice_id: str, model: str, retries: 
                 if r.status_code >= 400:  # zły klucz, głos, brak środków — ponawianie nic nie da
                     raise TTSRequestError(f"HTTP {r.status_code}: {r.text[:500]} (voice_id={voice_id!r}, model={model!r})")
                 data = r.json()
+                _delete_history(r, headers)
                 break
             except TTSRequestError:
                 raise

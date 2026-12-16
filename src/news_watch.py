@@ -80,7 +80,8 @@ def news_due(ch: str, now: datetime):
     eps = json.loads(c.state.read_text(encoding="utf-8")).get("episodes", []) if c.state.exists() else []
     booked = {datetime.fromisoformat(e["publish_at"]).astimezone(tz).date() for e in eps if e.get("publish_at")}
     day = (now + MIN_LEAD).astimezone(tz).date()
-    while day.weekday() != 5 or day in booked:
+    news_week = (lambda d: (d.toordinal() // 7) % 4 == 2) if os.environ.get("RUBRIC_BY_WEEK", "1") != "0" else (lambda d: True)
+    while day.weekday() != 5 or day in booked or not news_week(day):  # tydzień rubryki "news" (scheduler.WEEK_ROTATION)
         day += timedelta(days=1)
     start = datetime(day.year, day.month, day.day, 18, tzinfo=tz)
     return day if start - now <= LEAD else None
