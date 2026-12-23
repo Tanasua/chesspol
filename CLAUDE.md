@@ -217,6 +217,8 @@ Pliki:
 - Lektorzy: src/voices.py — głos z sekretu + 3 głosy z biblioteki ElevenLabs na język, stały dla odcinka (hash id partii);
   głos z biblioteki dodawany do konta automatycznie, w razie błędu — głos z sekretu. VOICE_ROTATION=0 wyłącza.
 - Historia ElevenLabs: po każdym nagraniu wpis jest usuwany (tts_elevenlabs._delete_history; KEEP_TTS_HISTORY=1 wyłącza).
+  23.12.2026: gdy brak nagłówka history-item-id — szukamy wpisu w GET /v1/history (ten tekst, ten głos) i usuwamy;
+  każde niepowodzenie (brak wpisu, HTTP != 200, klucz bez uprawnienia do historii) = ::warning:: w logu.
 - Kanał niemiecki wstrzymany (stary kanał DE to teraz newsowy DREI MINUTEN): publish_de.yml wyłączony, news_watch bez de.
   Szachy NIGDY nie idą na DREI MINUTEN; ewentualny nowy kanał DE — osobny token.
 - Projekt makiety co tydzień (16.12.2026, themes.design_for/apply): plansza 5 wariantów (brown/green/yellow/blue/purple,

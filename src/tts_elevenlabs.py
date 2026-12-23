@@ -75,18 +75,53 @@ def words_from_alignment(alignment: dict) -> tuple[list, list, list]:
 FALLBACK_MODEL = "eleven_multilingual_v2"
 
 
-def _delete_history(r, headers) -> None:
-    """Usuwa wygenerowane nagranie z historii ElevenLabs (decyzja właściciela 16.12.2026: nie zostawiamy tekstów
-    w kabinecie). Plik jest już w odpowiedzi i w cache. Błąd nie przerywa odcinka. KEEP_TTS_HISTORY=1 wyłącza."""
+HISTORY_URL = "https://api.elevenlabs.io/v1/history"
+
+
+def _find_history_ids(headers, text: str, voice_id: str, since: float) -> list[str]:
+    """Wpisy historii z tym tekstem (albo z tym głosem, utworzone od `since`) — gdy API nie dało history-item-id."""
+    try:
+        resp = requests.get(HISTORY_URL, params={"page_size": 20, "voice_id": voice_id},
+                            headers=headers, timeout=30)
+        if resp.status_code != 200:
+            print(f"::warning::Historia ElevenLabs: lista HTTP {resp.status_code}: {resp.text[:200]}")
+            return []
+        items = resp.json().get("history") or []
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::Historia ElevenLabs: lista {e.__class__.__name__}")
+        return []
+    same_text = [it["history_item_id"] for it in items
+                 if it.get("history_item_id") and (it.get("text") or "").strip() == text.strip()]
+    if same_text:
+        return same_text
+    return [it["history_item_id"] for it in items
+            if it.get("history_item_id") and (it.get("date_unix") or 0) >= since - 5]
+
+
+def _delete_history(r, headers, text: str = "", voice_id: str = "", since: float = 0.0) -> None:
+    """Usuwa wygenerowane nagranie z historii ElevenLabs (decyzja właściciela 16.12.2026, potwierdzona 23.12.2026:
+    po generacji nic nie zostaje w kabinecie). Plik jest już w odpowiedzi i w cache. Błąd nie przerywa odcinka,
+    ale każde niepowodzenie jest widoczne jako ::warning:: w logu. KEEP_TTS_HISTORY=1 wyłącza."""
     if os.environ.get("KEEP_TTS_HISTORY") == "1":
         return
-    hid = r.headers.get("history-item-id") or r.headers.get("request-id")
-    if not hid:
+    hid = r.headers.get("history-item-id")
+    ids = [hid] if hid else []
+    if not ids and voice_id:
+        for wait in (0, 3, 8):  # historia bywa zapisywana z opóźnieniem
+            time.sleep(wait)
+            ids = _find_history_ids(headers, text, voice_id, since)
+            if ids:
+                break
+    if not ids:
+        print("::warning::Historia ElevenLabs: nie znaleziono wpisu do usunięcia")
         return
-    try:
-        requests.delete(f"https://api.elevenlabs.io/v1/history/{hid}", headers=headers, timeout=30)
-    except Exception as e:  # noqa: BLE001
-        print(f"::warning::Historia ElevenLabs: {e.__class__.__name__}")
+    for item_id in ids:
+        try:
+            resp = requests.delete(f"{HISTORY_URL}/{item_id}", headers=headers, timeout=30)
+            if resp.status_code not in (200, 204):
+                print(f"::warning::Historia ElevenLabs: usuwanie HTTP {resp.status_code}: {resp.text[:200]}")
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::Historia ElevenLabs: usuwanie {e.__class__.__name__}")
 
 
 def synthesize(text: str, cache_dir: Path, voice_id: str, model: str = DEFAULT_MODEL,
@@ -118,6 +153,7 @@ def _synthesize(text: str, cache_dir: Path, voice_id: str, model: str, retries: 
         last_err = None
         for attempt in range(retries):
             try:
+                started = time.time()
                 r = requests.post(url, params={"output_format": OUTPUT_FORMAT}, json=body,
                                   headers=headers, timeout=180)
                 if r.status_code == 429 or r.status_code >= 500:
@@ -125,7 +161,7 @@ def _synthesize(text: str, cache_dir: Path, voice_id: str, model: str, retries: 
                 if r.status_code >= 400:  # zły klucz, głos, brak środków — ponawianie nic nie da
                     raise TTSRequestError(f"HTTP {r.status_code}: {r.text[:500]} (voice_id={voice_id!r}, model={model!r})")
                 data = r.json()
-                _delete_history(r, headers)
+                _delete_history(r, headers, body["text"], voice_id, started)
                 break
             except TTSRequestError:
                 raise
