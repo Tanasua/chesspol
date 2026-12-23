@@ -99,6 +99,9 @@ jobs:
           PUBLISH_TZ: Europe/Kyiv
           PUBLISH_HOUR: "18"
           INTERVAL_DAYS: "7"           # 1 odcinek na tydzień na kanał (decyzja właściciela 16.12.2026)
+          COVER_AI: "0"                # 23.12.2026: bez OpenAI — okładka z naszego cover.py
+          SCRIPT_SOURCE: claude        # 23.12.2026: scenariusze pisze Claude (scripts*/), bez OpenAI
+          NEWS_FALLBACK_HOURS: "168"   # 23.12.2026: news_watch (OpenAI) wyłączony — sobota "news" z katalogu
           BUFFER: ${{ inputs.ahead || '2' }}         # 2 tygodnie naprzód (1 odcinek/tydz.)
           MAX_PER_RUN: ${{ inputs.ahead || '1' }}
           FIRST_DAY: ${{ inputs.first_day }}

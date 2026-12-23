@@ -337,6 +337,10 @@ def produce(game: dict, publish_at: datetime, no_upload: bool, dry_tts: bool = F
     _d = themes.apply(publish_at.astimezone(TZ))  # plansza, figury i krój nagłówków wg tygodnia (themes.design_for)
     print(f"Projekt tygodnia: plansza {_d['board']}, figury {_d['pieces']}, krój {_d['font']}")
     if not script_path.exists():
+        if os.environ.get("SCRIPT_SOURCE", "claude") == "claude":
+            # decyzja właściciela 23.12.2026: scenariusze pisze Claude (sesja Claude Code), nie OpenAI
+            raise SystemExit(f"::error::Brak scenariusza {script_path.relative_to(ROOT)} — napisze go sesja Claude "
+                             f"(script_gen.py --prompt-out / --from-json). SCRIPT_SOURCE=openai przywraca OpenAI.")
         run([py, str(SRC / "script_gen.py"), "--pgn", str(pgn), "--out", str(script_path), "--name", gid])
     run([py, str(SRC / "main.py"), "--pgn", str(pgn), "--script", str(script_path), "--out", str(video)]
         + (["--dry-run"] if dry_tts else []))

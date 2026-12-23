@@ -1,0 +1,170 @@
+{
+  "hook": {
+    "text": "Everything looks holdable, and then the whole endgame hangs on a single tempo. Can you spot the moment before it's gone?",
+    "ply": 124
+  },
+  "yt_hook": "Then Everything Flipped!",
+  "yt_detail": "Duda beats Carlsen after 74 moves",
+  "kicker": "ENDGAME DRAMA!",
+  "title": "The Tiebreak Thriller",
+  "description": "Magnus Carlsen and Jan-Krzysztof Duda meet in the semifinal tiebreak of the FIDE World Cup 2021 in Sochi. A long, controlled position turns into an endgame where tiny tempo gains change everything. Watch how Black gets an edge, nearly lets it slip, and then grabs a second chance in the bishop endgame. In the end, Duda takes the game against Carlsen.",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": "Introduction",
+      "pause_after": 0.6,
+      "text": "Magnus Carlsen has White, Jan-Krzysztof Duda has Black, in the semifinal tiebreak of the FIDE World Cup twenty twenty-one in Sochi. Any transition can decide it. White starts: {{m:1}}. Duda answers right away: {{m:2}}."
+    },
+    {
+      "id": "s02",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:5}} Carlsen gives an early check, and Duda blocks solidly: {{m:6}}. {{s:7}} The queens come out early, but the position stays under control: {{m:8}}."
+    },
+    {
+      "id": "s03",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Carlsen tucks his king away: {{m:9}}. {{s:13}} Both sides build up the center, with no clear target yet. Then White opens things up: {{m:15}}. Black takes the tension at once: {{m:16}}."
+    },
+    {
+      "id": "s04",
+      "chapter": "Slow Pressure",
+      "pause_after": 0.6,
+      "text": "{{s:18}} The center closes, and Duda plants a knight actively: {{m:20}}. {{s:22}} After the trade, the black bishop looks for an active diagonal: {{m:24}}."
+    },
+    {
+      "id": "s05",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:26}} Both kings are settled now. Carlsen swings his queen toward the kingside: {{m:27}}. Duda puts a rook on the open file: {{m:30}}. {{s:32}} His knight eyes the queenside pawns."
+    },
+    {
+      "id": "s06",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "Carlsen firms up his pawn chain: {{m:33}}. Duda switches his queen to the other side: {{m:36}}. {{s:38}} For now it's a fight for squares, not material. {{s:40}} The engine sees near equality."
+    },
+    {
+      "id": "s07",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Duda keeps the queen active: {{m:42}}. Carlsen gains space on the kingside: {{m:45}}. {{s:46}} Black stays calm and keeps pushing on the other wing. After the advance there, the first small imbalance appears: {{m:50}}."
+    },
+    {
+      "id": "s08",
+      "chapter": "Duda Takes Over",
+      "pause_after": 0.8,
+      "text": "Carlsen grabs on the queenside: {{m:51}}. Duda doesn't bite and gives his king some air: {{m:52}}. Then comes a quiet moment, after which Black is clearly more comfortable: {{m:53}}. Duda finds the regrouping: {{m:54}}."
+    },
+    {
+      "id": "s09",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:56}} The black queen dives deep, and Carlsen confronts her. Duda keeps her active: {{m:58}}. Then he drops the knight into White's structure: {{m:60}}. {{s:62}} The pressure stays, even without an immediate win."
+    },
+    {
+      "id": "s10",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Carlsen looks for counterplay along the second rank: {{m:63}}. Duda first improves his bishop: {{m:66}}. Then a knight move ties down the white pieces: {{m:68}}. {{s:70}} The queen stays alert, and Black is a bit better. {{s:72}} Nothing is decided yet."
+    },
+    {
+      "id": "s11",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Carlsen takes material off the board: {{m:73}}. Duda recaptures: {{m:74}}. Carlsen pulls his rook back: {{m:75}}. According to the engine, Black could have squeezed out even more here, but Duda goes for activity: {{m:76}}."
+    },
+    {
+      "id": "s12",
+      "chapter": "The Transition",
+      "pause_after": 0.8,
+      "text": "{{s:78}} More pieces leave the board. Duda centralizes his queen: {{m:80}}. {{s:82}} His rook breaks in, but Carlsen holds on stubbornly. Then comes another quiet white move, and the evaluation swings harder toward Black: {{m:83}}."
+    },
+    {
+      "id": "s13",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Duda pulls the bishop back and keeps everything covered: {{m:84}}. Lines open on the kingside: {{m:86}}. Duda forces the queen trade: {{m:88}}. Carlsen takes: {{m:89}}. Black recaptures with the pawn: {{m:90}}."
+    },
+    {
+      "id": "s14",
+      "chapter": "",
+      "pause_after": 1.2,
+      "text": "Now it gets decided whether Black is just comfortable or can really play for a win. Carlsen pushes in the center: {{m:91}}. According to the engine, Duda has the best reply. Can you find it? {{p}} That's exactly what happens: {{m:92}}."
+    },
+    {
+      "id": "s15",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Carlsen brings the rook back: {{m:93}}. Duda activates his rook deep in White's camp: {{m:94}}. White trades: {{m:95}}. After Black's reply, a dangerous passed pawn remains: {{m:96}}. {{s:98}} The edge shrinks a lot later on, and the endgame stays open."
+    },
+    {
+      "id": "s16",
+      "chapter": "Bishop Endgame",
+      "pause_after": 1.2,
+      "text": "Carlsen seizes the chance and brings his king closer: {{m:99}}. Duda plays a king move, and suddenly the engine sees equality: {{m:100}}. White has a resource here that holds everything together. Can you find it? {{p}} Carlsen finds it: {{m:101}}."
+    },
+    {
+      "id": "s17",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Duda steps aside: {{m:102}}. {{s:105}} Carlsen gets rid of the dangerous pawn and can breathe again. Black gains space on the kingside: {{m:106}}. {{s:108}} The bishops aren't just staring at each other, they're fighting for tempi."
+    },
+    {
+      "id": "s18",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Carlsen fixes the far pawn: {{m:109}}. Duda brings his bishop back to defend: {{m:110}}. {{s:112}} A check drives the king away again. {{s:114}} The position stays hard to crack."
+    },
+    {
+      "id": "s19",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Carlsen repeats the path forward: {{m:115}}. Duda tries a different bishop setup: {{m:116}}. White pulls the bishop back: {{m:117}}. Black keeps the king active: {{m:118}}. {{s:120}} It all looks holdable."
+    },
+    {
+      "id": "s20",
+      "chapter": "",
+      "pause_after": 1.3,
+      "text": "Carlsen goes hunting with his king: {{m:121}}. Duda puts his bishop on the edge: {{m:122}}. Now comes the moment where an almost equal position tips over: {{m:123}}. According to the engine, Duda has the best reply. Do you see it? {{p}} Here it is: {{m:124}}."
+    },
+    {
+      "id": "s21",
+      "chapter": "The Decision",
+      "pause_after": 0.8,
+      "text": "Carlsen immediately tries for counterplay with his passed pawn: {{m:125}}. Duda answers coolly and cuts off the white king: {{m:126}}. White has to go back on defense: {{m:127}}. {{s:128}} Black stays flexible."
+    },
+    {
+      "id": "s22",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Carlsen puts his bishop on the blockade: {{m:129}}. Duda forces a decision: {{m:130}}. White takes the pawn: {{m:131}}. In return, Black grabs the key pawn on the other wing: {{m:132}}."
+    },
+    {
+      "id": "s23",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Carlsen keeps his bishop active: {{m:133}}. Duda steps back onto the diagonal: {{m:134}}. The white king runs toward the pawn: {{m:135}}. Black pushes his passed pawn further: {{m:136}}. {{s:137}} White blockades, but Black brings his king closer: {{m:138}}."
+    },
+    {
+      "id": "s24",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "The white king gets pushed aside: {{m:139}}. Duda improves his king: {{m:140}}. Carlsen comes back: {{m:141}}. Black breaks in further: {{m:142}}."
+    },
+    {
+      "id": "s25",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Carlsen looks for a foothold with his bishop: {{m:143}}. Duda answers precisely and keeps both wings in his grip: {{m:144}}. White takes the pawn: {{m:145}}. Black eliminates the dangerous passed pawn: {{m:146}}."
+    },
+    {
+      "id": "s26",
+      "chapter": "",
+      "pause_after": 1.0,
+      "text": "Carlsen tries one last king move: {{m:147}}. Duda places his bishop so that White's pawns are no longer enough: {{m:148}}. Carlsen realized his position was lost, and resigned. This game matters because Duda kept control in a tiebreak against Carlsen, even after the winning path had vanished once."
+    }
+  ],
+  "key_moments": []
+}

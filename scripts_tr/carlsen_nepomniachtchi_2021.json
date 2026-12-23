@@ -1,0 +1,209 @@
+{
+  "hook": {
+    "text": "Yedi saatten fazla oyun, tahtada çok az taş kaldı. Ve tek bir vezir hamlesi bütün hikâyeyi değiştirdi.",
+    "ply": 266
+  },
+  "yt_hook": "Tahtada 136 Hamle!",
+  "yt_detail": "Carlsen 136 hamlelik oyunu kazandı",
+  "kicker": "TARİHİ!",
+  "title": "Dubai'deki Uzun Savaş",
+  "description": "Magnus Carlsen ve Ian Nepomniachtchi, Dubai'deki 2021 Dünya Satranç Şampiyonası maçının altıncı oyununu oynuyor. Oyun 136 hamlelik bir maratona dönüştü ve dünya şampiyonluğu maçları tarihinin en uzun oyunu oldu. Dengeli başlangıcı, vezirlerle kalelerin uzun mücadelesini ve son oyunsonundaki belirleyici dönüşü izleyin. Bu galibiyet Carlsen'i maçta 3½-2½ öne geçirdi.",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": "Giriş",
+      "pause_after": 0.6,
+      "text": "Dubai, FIDE Dünya Satranç Şampiyonası maçı, altıncı oyun. Beyazlarda Magnus Carlsen, siyahlarda Ian Nepomniachtchi. Carlsen iki bin on üçten beri şampiyon, Nepomniachtchi ise Yekaterinburg'daki Adaylar Turnuvası'nı kazanarak rakip olma hakkını aldı. Taç ortada."
+    },
+    {
+      "id": "s02",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "Carlsen maçın altıncı oyununa başlıyor: {{m:1}}. {{s:7}} Beyaz, fianketolu sakin bir düzen seçiyor. {{s:13}} Siyah merkezde hemen soru soruyor, oyun aşağı yukarı dengede."
+    },
+    {
+      "id": "s03",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:19}} Taşlar hiç acele etmeden en iyi karelerine yerleşiyor. {{s:25}} Vezir kanadında baskı artıyor, ama iki oyuncu da dengeyi koruyor."
+    },
+    {
+      "id": "s04",
+      "chapter": "Sakin Açılış",
+      "pause_after": 0.5,
+      "text": "{{s:31}} Beyaz baskı kuruyor, siyah şahın önündeki piyon yapısı değişebilir. {{s:37}} Değişimler başladı, yine de konum dengeye yakın."
+    },
+    {
+      "id": "s05",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:43}} Şahlar geliyor, ama doğrudan bir saldırı yok. {{s:49}} İki oyuncu da kalelerini açıyor, gerilim artık dikeylere taşınıyor."
+    },
+    {
+      "id": "s06",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:55}} Vezirler hâlâ tahtada, bu yüzden her şah önemli. {{s:61}} Şah kenarda biraz nefes alıyor, piyonlar iki kanatta da ilerliyor."
+    },
+    {
+      "id": "s07",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:67}} Siyah bir piyon alıp girişimi ele geçirmeye çalışıyor. {{s:73}} Beyaz kale kurtulup geri dönüyor, denge yine bulanık."
+    },
+    {
+      "id": "s08",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:79}} At merkeze dönüyor, sanki beyaz her şey kontrol altında diyor. {{s:85}} Ama siyahın uzaktaki piyonu ve veziri epey sorun çıkarıyor."
+    },
+    {
+      "id": "s09",
+      "chapter": "Vezirlerin Çekişmesi",
+      "pause_after": 0.5,
+      "text": "{{s:91}} Artık kaleler, vezirler ve hafif taşlarla bir halat çekme oyunu var. {{s:97}} Siyah şah öne çıkıyor, beyaz kaleler ise yedinci ve sekizinci yatayı düşlüyor."
+    },
+    {
+      "id": "s10",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:103}} Hamleler tekrar ediyor gibi, ama iki oyuncu da yeni açılar arıyor. {{s:109}} Kale yukarı çıkıyor, sonra geri dönüyor, asıl mücadele artık zamanla ve yorgunlukla da."
+    },
+    {
+      "id": "s11",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:115}} Vezir sürekli şah tehdidi yapıyor. {{s:121}} Beyaz şah merkeze yaklaşıyor, oyunsonu birden çok insani görünmeye başlıyor."
+    },
+    {
+      "id": "s12",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:127}} Beyaz kale canlanıyor, ama siyah peşini bırakmıyor. {{s:133}} İki tarafın planı da net: veziri tetikte tut, kaleyi aktif tut."
+    },
+    {
+      "id": "s13",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:139}} Burada hataya neredeyse hiç yer yok. {{s:145}} Beyaz küçük baskısını koruyor, ama zafer hâlâ çok uzakta."
+    },
+    {
+      "id": "s14",
+      "chapter": "Kale Oyunsonu",
+      "pause_after": 0.6,
+      "text": "{{s:151}} Kaleler siyahın kampında dolaşıyor, siyah fil ise duvar gibi duruyor. {{s:157}} Beyaz bir piyon alıp denemelerini artırıyor, ama motor hâlâ temiz bir yol görmüyor."
+    },
+    {
+      "id": "s15",
+      "chapter": "",
+      "pause_after": 1.2,
+      "text": "Siyahın önünde büyük bir seçim var. Şah geride mi kalacak, yoksa siyah aktiflik için malzeme mi verecek? {{p}} İşte cevap: {{m:162}}. Motor bu fikrin neden ayakta kaldığını gösteriyor: {{v:162}}. Malzeme gidiyor gibi, ama vezirin aktifliği dengeyi kurtarıyor."
+    },
+    {
+      "id": "s16",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:168}} Beyazın aldığını tutmak kolay değil. {{s:174}} Siyah şahlarla ve vezir hamleleriyle kaleyi sürekli bağlıyor."
+    },
+    {
+      "id": "s17",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:180}} İzleyicilerin nefesini tuttuğu yer tam burası, oyuncular artık saniye değil güç sayıyor. {{s:186}} Beyazın hâlâ sadece küçük bir üstünlüğü var, zafer değil."
+    },
+    {
+      "id": "s18",
+      "chapter": "Tekrarlanan Hamleler",
+      "pause_after": 0.5,
+      "text": "{{s:192}} Beyaz şahı tekrar tekrar rahatsız ediyor, ama siyah her seferinde bir çıkış buluyor. {{s:198}} At şahlarla zıplıyor, vezir yine arkadan vuruyor."
+    },
+    {
+      "id": "s19",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:204}} İkisi de tek bir yanlış yolun bütün emeği sileceğini biliyor. {{s:210}} Beyaz atı geri çekiyor, kaleyi kurtarıyor, oyun yine bir döngüye giriyor."
+    },
+    {
+      "id": "s20",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:216}} Siyah vezir yine şah çekiyor. {{s:222}} Beyaz şah öne çıkıyor, gerçek piyon yarışı başlamak üzere."
+    },
+    {
+      "id": "s21",
+      "chapter": "İki Piyonun Yarışı",
+      "pause_after": 0.5,
+      "text": "{{s:228}} Ha dikeyi açılıyor, vezir piyonları toplamaya başlıyor. {{s:234}} Beyaz kale aktif, ama zafere giden yol hâlâ çok dar."
+    },
+    {
+      "id": "s22",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "{{s:240}} Siyah geri çekiliyor, beyaz biraz zaman kazanıyor. {{s:246}} Şah yağmurunun ortasında beyaz şah güvenli bir kare arıyor."
+    },
+    {
+      "id": "s23",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "{{s:252}} Artık hikâyenin merkezinde iki beyaz piyon var. {{s:258}} Şah, kale ve at birlikte onları ileri itiyor, siyah vezir ise son kale."
+    },
+    {
+      "id": "s24",
+      "chapter": "Son Dönüş",
+      "pause_after": 1.3,
+      "text": "{{s:264}} Beyaz şah çok ileri gitti, ama son kilit henüz açılmadı. Ve siyah, motorun değerlendirmesini birden beyazın lehine çeviren hamleyi yapıyor: {{m:266}}. Motorun varyantına bakın: {{v:266}}. Savunma tam buradan itibaren çok zorlaştı."
+    },
+    {
+      "id": "s25",
+      "chapter": "",
+      "pause_after": 0.9,
+      "text": "Şimdi soru beyaza. Bütün konumu açan sakin cevabı bulabilir misiniz? {{p}} Carlsen oynadı: {{m:267}}. Geçer piyon ve kale birlikte siyah şahı bağlıyor."
+    },
+    {
+      "id": "s26",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Siyah son bir savunma denemesi yapıyor, ama beyazın cevabı hazır. Son hamle: {{m:271}}. Nepomniachtchi konumunun kaybedildiğini anladı ve terk etti."
+    },
+    {
+      "id": "s27",
+      "chapter": "Neden Önemli",
+      "pause_after": 0.6,
+      "text": "Bu sadece bir galibiyet değildi. Oyun, dünya şampiyonluğu maçları tarihinin en uzunu oldu: yüz otuz altı hamle ve tahta başında yaklaşık yedi saat kırk yedi dakika. Ayrıca beş yılı aşkın bir sürenin ardından şampiyonluk maçlarındaki ilk kararlı klasik oyundu."
+    },
+    {
+      "id": "s28",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Bu galibiyet Carlsen'e üç buçuğa iki buçuk üstünlük getirdi. Daha sonra on birinci oyunu kazandı, maçı yedi buçuğa üç buçuk aldı ve beşinci dünya şampiyonluğu unvanını kazandı. Bu oyun bu yüzden hatırlanıyor: sabır, yorgunluk ve son hamleye kadar kesin hesap."
+    }
+  ],
+  "key_moments": [
+    {
+      "ply": 162,
+      "kind": "sacrifice",
+      "line": [
+        "b7a7",
+        "d3d1",
+        "a7c7",
+        "d1h1"
+      ],
+      "line_san": "Rxa7 Qd1 Rc7 Qh1",
+      "eval_before": 26,
+      "eval_after": 27
+    },
+    {
+      "ply": 266,
+      "kind": "turn",
+      "line": [
+        "f5f7",
+        "g6e6",
+        "h5g7",
+        "e8f7"
+      ],
+      "line_san": "Rf7 Qxe6 Ng7+ Kxf7",
+      "eval_before": 275,
+      "eval_after": 895
+    }
+  ]
+}
