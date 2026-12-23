@@ -114,6 +114,18 @@
       "thumbnail": "us_kamsky_karpov_1996_cover_ai.jpg",
       "rubric": "national",
       "day_rubric": "national"
+    },
+    {
+      "id": "carlsen_duda_2021",
+      "publish_at": "2026-12-26T23:30:00+00:00",
+      "title": "Then Everything Flipped! | Carlsen – Duda (2021) — Duda beats Carlsen after 74 moves",
+      "mode": "youtube",
+      "package": "out/packages/en-ep012-carlsen_duda_2021",
+      "release_url": "https://github.com/Tanasua/chesspol/releases/tag/en-ep012-carlsen_duda_2021",
+      "video_id": "qshAiBzsrpw",
+      "thumbnail": "carlsen_duda_2021_cover.jpg",
+      "rubric": "top",
+      "day_rubric": "news"
     }
   ]
 }
