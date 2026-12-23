@@ -269,6 +269,9 @@ def main() -> int:
     ap.add_argument("--no-engine", action="store_true")
     ap.add_argument("--table-only", action="store_true")
     ap.add_argument("--force", action="store_true", help="nadpisz istniejący plik")
+    ap.add_argument("--from-json", help="scenariusz napisany przez Claude (sesja Claude Code, decyzja właściciela "
+                    "23.12.2026: bez OpenAI) — ta sama walidacja i zapis, bez wywołania API")
+    ap.add_argument("--prompt-out", help="zapisz prompt kanału i wiadomość wejściową do katalogu (dla sesji Claude)")
     args = ap.parse_args()
 
     game = load_game(args.pgn)
@@ -292,6 +295,27 @@ def main() -> int:
 
     if args.table_only:
         print(build_user_message(game, name, evals, moments))
+        return 0
+
+    if args.prompt_out:
+        d = Path(args.prompt_out)
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "system.md").write_text(PROMPT_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+        (d / "user.md").write_text(build_user_message(game, name, evals, moments), encoding="utf-8")
+        (d / "schema.json").write_text(json.dumps(SCRIPT_SCHEMA, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"Prompt: {d}/system.md, {d}/user.md, {d}/schema.json")
+        return 0
+
+    if args.from_json:
+        script, err, warnings = _validate(Path(args.from_json).read_text(encoding="utf-8"), game, moments)
+        if script is None:
+            print(f"BŁĄD walidacji: {err}", file=sys.stderr)
+            return 1
+        for w in warnings:
+            print("UWAGA:", w, file=sys.stderr)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(script, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"Zapisano: {out} ({len(script['segments'])} segmentów)")
         return 0
 
     script, warnings = generate(game, name, args.model, evals, moments)

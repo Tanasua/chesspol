@@ -225,3 +225,12 @@ Pliki:
   cykl 5 tyg.), figury 3 komplety (classic / ivory — kość słoniowa+heban / slate — chłodna biel+grafit, cykl 3 tyg.),
   krój nagłówków 3 (Playfair / Raleway / Montserrat, co 4 tyg.; kanał hi — zawsze Hind). Zmienne: BOARD_THEME, PIECE_STYLE,
   HEAD_FONT (ustawia scheduler/news przed renderem). Żółta plansza ma niebieskie podświetlenie ruchu (theme "hl").
+
+## Decyzja właściciela 23.12.2026: bez OpenAI
+- Scenariusze pisze Claude (sesja Claude Code), nie OpenAI: SCRIPT_SOURCE=claude w publish*.yml — brak pliku scripts*/<id>.json
+  zatrzymuje odcinek z ::error:: (bez wywołania API). Przygotowanie: `CHANNEL=xx python src/script_gen.py --pgn games/<id>.pgn
+  --out /dev/null --prompt-out /tmp/xx` (system.md + user.md + schema.json), potem sesja pisze JSON i waliduje:
+  `CHANNEL=xx python src/script_gen.py --pgn games/<id>.pgn --out scripts_xx/<id>.json --from-json plik.json`.
+  SCRIPT_SOURCE=openai przywraca stare generowanie.
+- Okładki bez OpenAI: COVER_AI=0 — miniatura z naszego cover.py.
+- news_watch (OpenAI) wyłączony; NEWS_FALLBACK_HOURS=168 — sobota "news" dostaje partię z katalogu (zastępstwo wg pick).

@@ -1,0 +1,146 @@
+{
+  "hook": {
+    "text": "Jeden cichy ruch białych i równa partia z szesnastoletnim rywalem wymyka się spod kontroli. Zobaczycie moment, w którym wszystko pękło.",
+    "ply": 63
+  },
+  "yt_hook": "Młody cios w faworyta!",
+  "yt_detail": "16-letni Praggnanandhaa ogrywa Carlsena",
+  "kicker": "SENSACJA!",
+  "title": "Mistrz pod presją",
+  "description": "W 8. rundzie Airthings Masters 2022 Magnus Carlsen gra białymi z 16-letnim Rameshbabu Praggnanandhaą w szachach szybkich online. Przed partią Carlsen miał serię trzech wygranych, a Praggnanandhaa zaczął skromnie: jedna wygrana, dwa remisy i cztery porażki. Zobaczcie, jak równa pozycja przechodzi w końcówkę hetmańską, w której jeden wybór gwałtownie zmienia ocenę. To zwycięstwo uczyniło Praggnanandhę trzecim indyjskim szachistą, który pokonał Carlsena.",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": "Kontekst partii",
+      "pause_after": 0.7,
+      "text": "Airthings Masters dwa tysiące dwadzieścia dwa, ósma runda, szachy szybkie online z udziałem szesnastu graczy. Magnus Carlsen gra białymi, Rameshbabu Praggnanandhaa czarnymi. Mistrz świata i numer jeden idzie po trzech wygranych z rzędu, a szesnastoletni rywal zaczął turniej skromnie: jedna wygrana, dwa remisy i cztery porażki."
+    },
+    {
+      "id": "s02",
+      "chapter": "",
+      "pause_after": 0.5,
+      "text": "Partia zaczyna się spokojnie: {{m:1}}. Praggnanandhaa odpowiada bez pośpiechu: {{m:2}}. {{s:7}} Centrum jest już gęste, a czarne od razu stawiają je pod znakiem zapytania: {{m:8}}."
+    },
+    {
+      "id": "s03",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Zaczynają się pierwsze wymiany: {{m:11}}. Czarne nie pozwalają centrum się rozsypać: {{m:12}}. Carlsen kontynuuje rozwój: {{m:13}}. {{s:18}} Oba króle są już bezpieczne, a napięcie przenosi się na otwarte linie."
+    },
+    {
+      "id": "s04",
+      "chapter": "Debiut bez ryzyka",
+      "pause_after": 0.6,
+      "text": "Teraz przychodzą małe, pożyteczne ruchy: {{m:19}}. Odpowiedź jest równie spokojna: {{m:20}}. {{s:22}} Figury stają się aktywniejsze, i to Carlsen pierwszy wchodzi do centrum: {{m:23}}. Praggnanandhaa nie panikuje: {{m:24}}."
+    },
+    {
+      "id": "s05",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Białe zwiększają nacisk: {{m:25}}. Czarne odpowiadają własnym planem: {{m:26}}. {{s:28}} Carlsen rozładowuje część napięcia: {{m:29}}. Praggnanandhaa przyjmuje wymianę: {{m:30}}."
+    },
+    {
+      "id": "s06",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Figura białych szuka nowej trasy: {{m:31}}. Hetman czarnych też zmienia kąt ataku: {{m:32}}. Białe przygotowują przerzut sił: {{m:33}}. Praggnanandhaa odpowiada ruchem do centrum: {{m:34}}."
+    },
+    {
+      "id": "s07",
+      "chapter": "Pierwsze rysy",
+      "pause_after": 0.7,
+      "text": "Carlsen przegania jedną groźną figurę: {{m:35}}. Czarne zachowują aktywność: {{m:36}}. Pozycja białych wygląda solidnie, ale grać jest coraz trudniej: {{m:37}}. Praggnanandhaa spokojnie podtrzymuje nacisk: {{m:38}}."
+    },
+    {
+      "id": "s08",
+      "chapter": "",
+      "pause_after": 1.0,
+      "text": "Carlsen gra ostrożnie: {{m:39}}. Czarne przesuwają siły bliżej centrum: {{m:40}}. I oto pierwszy naprawdę ostry wybór białych: {{m:41}}. Po nim czarne mogły zdobyć dużą przewagę, ale partia jeszcze się nie rozstrzygnęła."
+    },
+    {
+      "id": "s09",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Praggnanandhaa wybiera praktyczną drogę: {{m:42}}. Carlsen wraca figurą do centrum: {{m:43}}. Wymiany pomagają białym zdjąć część nacisku: {{m:44}}. Carlsen kończy tę falę: {{m:45}}."
+    },
+    {
+      "id": "s10",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Czarne znów stawiają figurę blisko króla: {{m:46}}. Carlsen wymienia wieże: {{m:47}}. Praggnanandhaa przyjmuje: {{m:48}}. Zaczyna się kolejna wymiana: {{m:49}}, a czarne kończą serię: {{m:50}}."
+    },
+    {
+      "id": "s11",
+      "chapter": "Hetmany zostają",
+      "pause_after": 0.7,
+      "text": "Po serii wymian na szachownicy zostają hetmany, lekkie figury i mnóstwo nerwów. Carlsen stabilizuje pozycję: {{m:51}}. Czarne utrwalają przewagę przestrzeni: {{m:52}}. {{s:56}} Czarny król schodzi z ostrej przekątnej, a partia przechodzi w manewry hetmanami."
+    },
+    {
+      "id": "s12",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Carlsen też chowa króla: {{m:57}}. Praggnanandhaa trzyma gońca na roboczej przekątnej: {{m:58}}. Biały hetman idzie po materiał: {{m:59}}. Czarny hetman wchodzi aktywniej: {{m:60}}."
+    },
+    {
+      "id": "s13",
+      "chapter": "",
+      "pause_after": 0.9,
+      "text": "Carlsen gra aktywnie na skrzydle: {{m:61}}. Ale czarny hetman staje bardzo blisko białego króla: {{m:62}}. Materiał się liczy, lecz w takich pozycjach ważniejsze jest, kto pierwszy stworzy realne groźby."
+    },
+    {
+      "id": "s14",
+      "chapter": "Przełom partii",
+      "pause_after": 1.2,
+      "text": "Pozycja wciąż jest bliska równowagi, ale następny wybór zmienia wszystko. Jak zagralibyście białymi, żeby nie wpuścić czarnych figur do króla? {{p}} W partii Carlsen wybiera: {{m:63}}. Właśnie tu przewaga gwałtownie przechodzi na stronę czarnych, a Praggnanandhaa od razu korzysta z okazji: {{m:64}}."
+    },
+    {
+      "id": "s15",
+      "chapter": "",
+      "pause_after": 0.7,
+      "text": "Carlsen próbuje zamknąć dojścia: {{m:65}}. Czarny hetman wdziera się jeszcze głębiej: {{m:66}}. Białe szukają obrony przez aktywność: {{m:67}}. Praggnanandhaa nie odpuszcza: {{m:68}}."
+    },
+    {
+      "id": "s16",
+      "chapter": "",
+      "pause_after": 0.9,
+      "text": "Carlsen szuka powietrza dla króla: {{m:69}}. Ale odpowiedź czarnych jest bardzo nieprzyjemna: {{m:70}}. Teraz biały król jest pod stałym ostrzałem, a czarny hetman dyktuje tempo."
+    },
+    {
+      "id": "s17",
+      "chapter": "Ostatni szturm",
+      "pause_after": 0.7,
+      "text": "Carlsen szuka kontrgry hetmanem: {{m:71}}. Praggnanandhaa przechodzi do konkretów: {{m:72}}. Biały hetman wraca do centrum: {{m:73}}. Czarne dokładają szacha: {{m:74}}."
+    },
+    {
+      "id": "s18",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Carlsen musi ruszyć królem, bo bezpiecznych pól jest już mało: {{m:75}}. Czarne podprowadzają skoczka jeszcze bliżej: {{m:76}}. Carlsen podejmuje ostatnią próbę stworzenia groźby: {{m:77}}."
+    },
+    {
+      "id": "s19",
+      "chapter": "",
+      "pause_after": 1.2,
+      "text": "Czarne mogą przypieczętować wygraną bez zbędnego ryzyka. Który ruch zakończył partię? {{p}} Oto on: {{m:78}}. Carlsen zrozumiał, że pozycja jest przegrana, i poddał partię."
+    },
+    {
+      "id": "s20",
+      "chapter": "Dlaczego to ważne",
+      "pause_after": 0.8,
+      "text": "To zwycięstwo przerwało serię Carlsena, trzy wygrane z rzędu w tym turnieju. Praggnanandhaa został trzecim indyjskim szachistą, który pokonał Carlsena, po Viswanathanie Anandzie i Pentali Harikrishnie."
+    },
+    {
+      "id": "s21",
+      "chapter": "",
+      "pause_after": 0.8,
+      "text": "Mówiło się o nim od dawna: w czerwcu dwa tysiące osiemnastego roku został arcymistrzem w wieku dwunastu lat, dziesięciu miesięcy i trzynastu dni. Po tej partii podawano, że był najmłodszym zawodnikiem, który pokonał Carlsena w czasie jego panowania jako mistrza świata, trwającego od dwa tysiące trzynastego roku."
+    },
+    {
+      "id": "s22",
+      "chapter": "",
+      "pause_after": 0.6,
+      "text": "Carlsen i tak wygrał potem Airthings Masters, pokonując w finale Jana Niepomniaszczija. Ale ta partia została osobną historią: młody arcymistrz wytrzymał presję i w końcówce wykorzystał decydującą niedokładność."
+    }
+  ],
+  "key_moments": []
+}
