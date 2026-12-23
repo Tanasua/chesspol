@@ -47,6 +47,18 @@
       "thumbnail": "fischer_spassky_1972_cover_ai.jpg",
       "rubric": "history",
       "day_rubric": "history"
+    },
+    {
+      "id": "carlsen_nepomniachtchi_2021",
+      "publish_at": "2026-12-26T17:50:00+00:00",
+      "title": "Tahtada 136 Hamle! | Carlsen – Nepomniachtchi (2021) — Carlsen 136 hamlelik oyunu kazandı",
+      "mode": "youtube",
+      "package": "out/packages/tr-ep005-carlsen_nepomniachtchi_2021",
+      "release_url": "https://github.com/Tanasua/chesspol/releases/tag/tr-ep005-carlsen_nepomniachtchi_2021",
+      "video_id": "aVzwt2yQNP8",
+      "thumbnail": "carlsen_nepomniachtchi_2021_cover.jpg",
+      "rubric": "top",
+      "day_rubric": "news"
     }
   ]
 }
