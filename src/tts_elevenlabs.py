@@ -8,6 +8,7 @@ NIE zweryfikowane na prawdziwym kluczu w środowisku deweloperskim — format od
 """
 from __future__ import annotations
 
+import atexit
 import base64
 import hashlib
 import json
@@ -98,10 +99,51 @@ def _find_history_ids(headers, text: str, voice_id: str, since: float) -> list[s
             if it.get("history_item_id") and (it.get("date_unix") or 0) >= since - 5]
 
 
+_PENDING: list[tuple[str, dict]] = []  # (history_item_id, headers) — usuwane przy wyjściu z procesu
+
+
+def _delete_ids(ids, headers) -> list[str]:
+    """Usuwa wpisy; zwraca te, które dały 404 (jeszcze ich nie ma w historii)."""
+    missing = []
+    for item_id in ids:
+        try:
+            resp = requests.delete(f"{HISTORY_URL}/{item_id}", headers=headers, timeout=30)
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::Historia ElevenLabs: usuwanie {e.__class__.__name__}")
+            continue
+        if resp.status_code == 404:
+            missing.append(item_id)
+        elif resp.status_code not in (200, 204):
+            print(f"::warning::Historia ElevenLabs: usuwanie HTTP {resp.status_code}: {resp.text[:200]}")
+    return missing
+
+
+def _flush_pending() -> None:
+    """23.12.2026: DELETE zaraz po generacji dawał 404 history_item_not_found — wpis pojawia się z opóźnieniem.
+    Dlatego id zbieramy i usuwamy na końcu procesu (po całym odcinku), z kilkoma ponowieniami."""
+    if not _PENDING:
+        return
+    headers = _PENDING[0][1]
+    left = [i for i, _ in _PENDING]
+    for wait in (0, 10, 30, 60):
+        time.sleep(wait)
+        left = _delete_ids(left, headers)
+        if not left:
+            break
+    print(f"Historia ElevenLabs: usunięto {len(_PENDING) - len(left)} z {len(_PENDING)} nagrań")
+    if left:
+        print(f"::warning::Historia ElevenLabs: {len(left)} nagrań nie pojawiło się w historii (404) — nic do usunięcia")
+    _PENDING.clear()
+
+
+atexit.register(_flush_pending)
+
+
 def _delete_history(r, headers, text: str = "", voice_id: str = "", since: float = 0.0) -> None:
     """Usuwa wygenerowane nagranie z historii ElevenLabs (decyzja właściciela 16.12.2026, potwierdzona 23.12.2026:
     po generacji nic nie zostaje w kabinecie). Plik jest już w odpowiedzi i w cache. Błąd nie przerywa odcinka,
-    ale każde niepowodzenie jest widoczne jako ::warning:: w logu. KEEP_TTS_HISTORY=1 wyłącza."""
+    ale każde niepowodzenie jest widoczne jako ::warning:: w logu. KEEP_TTS_HISTORY=1 wyłącza.
+    Samo usuwanie odbywa się na końcu procesu (_flush_pending)."""
     if os.environ.get("KEEP_TTS_HISTORY") == "1":
         return
     hid = r.headers.get("history-item-id")
@@ -115,13 +157,7 @@ def _delete_history(r, headers, text: str = "", voice_id: str = "", since: float
     if not ids:
         print("::warning::Historia ElevenLabs: nie znaleziono wpisu do usunięcia")
         return
-    for item_id in ids:
-        try:
-            resp = requests.delete(f"{HISTORY_URL}/{item_id}", headers=headers, timeout=30)
-            if resp.status_code not in (200, 204):
-                print(f"::warning::Historia ElevenLabs: usuwanie HTTP {resp.status_code}: {resp.text[:200]}")
-        except Exception as e:  # noqa: BLE001
-            print(f"::warning::Historia ElevenLabs: usuwanie {e.__class__.__name__}")
+    _PENDING.extend((i, dict(headers)) for i in ids)
 
 
 def synthesize(text: str, cache_dir: Path, voice_id: str, model: str = DEFAULT_MODEL,
