@@ -81,6 +81,18 @@
       "thumbnail": "carlsen_nepomniachtchi_2021_cover.jpg",
       "rubric": "top",
       "day_rubric": "top"
+    },
+    {
+      "id": "in_anand_shirov_2000",
+      "publish_at": "2026-12-26T15:40:00+00:00",
+      "title": "रूक एंडगेम का दबाव | Anand – Shirov (2000) — आनंद ने लंबा रूक एंडगेम जीता",
+      "mode": "youtube",
+      "package": "out/packages/hi-ep009-in_anand_shirov_2000",
+      "release_url": "https://github.com/Tanasua/chesspol/releases/tag/hi-ep009-in_anand_shirov_2000",
+      "video_id": "aabvUxRrVVc",
+      "thumbnail": "in_anand_shirov_2000_cover.jpg",
+      "rubric": "national",
+      "day_rubric": "news"
     }
   ]
 }
