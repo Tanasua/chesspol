@@ -504,6 +504,12 @@ def main() -> int:
             print("::error::Brak gotowych partii — dodaj zweryfikowane PGN (src/pgn_collect.py)")
             return 1
         print(f"{slot.astimezone(TZ):%Y-%m-%d} ({day_rubric}) — {rubric}: {game['id']} ({game['year']})")
+        if (os.environ.get("SCRIPT_SOURCE", "claude") == "claude" and not args.dry_tts
+                and not (L.scripts / f"{game['id']}.json").exists()):
+            # 23.12.2026: scenariusz pisze sesja Claude przed sobotą — do tego czasu spokojnie czekamy (bez błędu)
+            print(f"::warning::Czeka na scenariusz {(L.scripts / (game['id'] + '.json')).relative_to(ROOT)} "
+                  f"na {slot.astimezone(TZ):%Y-%m-%d} — napisze go sesja Claude")
+            break
         episode = produce(game, slot, args.no_upload, args.dry_tts, number=len(episodes) + 1, now=publish_now)
         episode["rubric"] = rubric
         episode["day_rubric"] = day_rubric
