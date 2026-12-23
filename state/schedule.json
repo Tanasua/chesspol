@@ -138,6 +138,18 @@
       "thumbnail": "pl_duda_caruana_2022_cover_ai.jpg",
       "rubric": "national",
       "day_rubric": "national"
+    },
+    {
+      "id": "carlsen_praggnanandhaa_2022",
+      "publish_at": "2026-12-26T19:40:00+00:00",
+      "title": "Młody cios w faworyta! | Carlsen – Praggnanandhaa (2022) — 16-letni Praggnanandhaa ogrywa Carlsena",
+      "mode": "youtube",
+      "package": "out/packages/ep015-carlsen_praggnanandhaa_2022",
+      "release_url": "https://github.com/Tanasua/chesspol/releases/tag/ep015-carlsen_praggnanandhaa_2022",
+      "video_id": "JvA1QhSR4Gs",
+      "thumbnail": "carlsen_praggnanandhaa_2022_cover.jpg",
+      "rubric": "top",
+      "day_rubric": "news"
     }
   ],
   "first_day": "2026-09-27"
