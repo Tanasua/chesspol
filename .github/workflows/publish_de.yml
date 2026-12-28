@@ -6,8 +6,9 @@ name: publish-episodes-de
 # (wideo, okładka, tytuł, opis, tagi, data) w GitHub Releases + opcjonalnie Telegram; tryb youtube: publishAt.
 # Publikacja raz w tygodniu Europe/Kyiv robi sam YouTube — opóźnienia crona nie mają znaczenia.
 on:
-  schedule:
-    - cron: "47 4 * * *"
+  # ПАУЗА (1.11.2026): розклад вимкнено на прохання власника
+  # schedule:
+  #   - cron: "47 4 * * *"
   workflow_dispatch:
     inputs:
       game:
